@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/RajsekharNandi/dsaa/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0152-maximum-product-subarray) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RajsekharNandi/dsaa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0053-maximum-subarray) |
 | [0115-distinct-subsequences](https://github.com/RajsekharNandi/dsaa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/RajsekharNandi/dsaa/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0152-maximum-product-subarray) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/RajsekharNandi/dsaa/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0940-distinct-subsequences-ii) |
