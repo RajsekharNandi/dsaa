@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/RajsekharNandi/dsaa/tree/master/0771-jewels-and-stones) |
 | [1096-brace-expansion-ii](https://github.com/RajsekharNandi/dsaa/tree/master/1096-brace-expansion-ii) |
+| [1189-maximum-number-of-balloons](https://github.com/RajsekharNandi/dsaa/tree/master/1189-maximum-number-of-balloons) |
 | [1338-reduce-array-size-to-the-half](https://github.com/RajsekharNandi/dsaa/tree/master/1338-reduce-array-size-to-the-half) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/RajsekharNandi/dsaa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RajsekharNandi/dsaa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/RajsekharNandi/dsaa/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/RajsekharNandi/dsaa/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1189-maximum-number-of-balloons](https://github.com/RajsekharNandi/dsaa/tree/master/1189-maximum-number-of-balloons) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/RajsekharNandi/dsaa/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/RajsekharNandi/dsaa/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
+| [1189-maximum-number-of-balloons](https://github.com/RajsekharNandi/dsaa/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/RajsekharNandi/dsaa/tree/master/1267-count-servers-that-communicate) |
 | [1603-design-parking-system](https://github.com/RajsekharNandi/dsaa/tree/master/1603-design-parking-system) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/RajsekharNandi/dsaa/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
