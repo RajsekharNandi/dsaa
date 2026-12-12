@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/RajsekharNandi/dsaa/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0152-maximum-product-subarray) |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/RajsekharNandi/dsaa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0142-linked-list-cycle-ii) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0032-longest-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/RajsekharNandi/dsaa/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0301-remove-invalid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/RajsekharNandi/dsaa/tree/master/0678-valid-parenthesis-string) |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajsekharNandi/dsaa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
