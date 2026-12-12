@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
 | [0643-maximum-average-subarray-i](https://github.com/RajsekharNandi/dsaa/tree/master/0643-maximum-average-subarray-i) |
+| [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/RajsekharNandi/dsaa/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/RajsekharNandi/dsaa/tree/master/0835-image-overlap) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/RajsekharNandi/dsaa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0142-linked-list-cycle-ii) |
+| [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/RajsekharNandi/dsaa/tree/master/0771-jewels-and-stones) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/RajsekharNandi/dsaa/tree/master/0933-number-of-recent-calls) |
 | [1352-product-of-the-last-k-numbers](https://github.com/RajsekharNandi/dsaa/tree/master/1352-product-of-the-last-k-numbers) |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/RajsekharNandi/dsaa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0142-linked-list-cycle-ii) |
+| [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/RajsekharNandi/dsaa/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Bit Manipulation
@@ -608,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Function
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/3934-smallest-unique-subarray) |
 ## Concurrency
