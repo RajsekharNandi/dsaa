@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RajsekharNandi/dsaa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
+| [0622-design-circular-queue](https://github.com/RajsekharNandi/dsaa/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/RajsekharNandi/dsaa/tree/master/0643-maximum-average-subarray-i) |
 | [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/RajsekharNandi/dsaa/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/RajsekharNandi/dsaa/tree/master/0933-number-of-recent-calls) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/RajsekharNandi/dsaa/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/RajsekharNandi/dsaa/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RajsekharNandi/dsaa/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RajsekharNandi/dsaa/tree/master/2073-time-needed-to-buy-tickets) |
@@ -395,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0092-reverse-linked-list-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/RajsekharNandi/dsaa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0142-linked-list-cycle-ii) |
+| [0622-design-circular-queue](https://github.com/RajsekharNandi/dsaa/tree/master/0622-design-circular-queue) |
 | [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/RajsekharNandi/dsaa/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
