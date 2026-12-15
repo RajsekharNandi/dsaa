@@ -417,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/RajsekharNandi/dsaa/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/RajsekharNandi/dsaa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0301-remove-invalid-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0301-remove-invalid-parentheses) |
+| [0841-keys-and-rooms](https://github.com/RajsekharNandi/dsaa/tree/master/0841-keys-and-rooms) |
 | [1096-brace-expansion-ii](https://github.com/RajsekharNandi/dsaa/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/RajsekharNandi/dsaa/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajsekharNandi/dsaa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -464,6 +465,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/RajsekharNandi/dsaa/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/RajsekharNandi/dsaa/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/RajsekharNandi/dsaa/tree/master/0145-binary-tree-postorder-traversal) |
+| [0841-keys-and-rooms](https://github.com/RajsekharNandi/dsaa/tree/master/0841-keys-and-rooms) |
 | [1202-smallest-string-with-swaps](https://github.com/RajsekharNandi/dsaa/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajsekharNandi/dsaa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/RajsekharNandi/dsaa/tree/master/1254-number-of-closed-islands) |
@@ -586,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/RajsekharNandi/dsaa/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/RajsekharNandi/dsaa/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajsekharNandi/dsaa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/RajsekharNandi/dsaa/tree/master/1791-find-center-of-star-graph) |
