@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/RajsekharNandi/dsaa/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/RajsekharNandi/dsaa/tree/master/0835-image-overlap) |
+| [0997-find-the-town-judge](https://github.com/RajsekharNandi/dsaa/tree/master/0997-find-the-town-judge) |
 | [1202-smallest-string-with-swaps](https://github.com/RajsekharNandi/dsaa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/RajsekharNandi/dsaa/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/RajsekharNandi/dsaa/tree/master/1267-count-servers-that-communicate) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/RajsekharNandi/dsaa/tree/master/0771-jewels-and-stones) |
+| [0997-find-the-town-judge](https://github.com/RajsekharNandi/dsaa/tree/master/0997-find-the-town-judge) |
 | [1096-brace-expansion-ii](https://github.com/RajsekharNandi/dsaa/tree/master/1096-brace-expansion-ii) |
 | [1189-maximum-number-of-balloons](https://github.com/RajsekharNandi/dsaa/tree/master/1189-maximum-number-of-balloons) |
 | [1202-smallest-string-with-swaps](https://github.com/RajsekharNandi/dsaa/tree/master/1202-smallest-string-with-swaps) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/RajsekharNandi/dsaa/tree/master/0997-find-the-town-judge) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/RajsekharNandi/dsaa/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1791-find-center-of-star-graph](https://github.com/RajsekharNandi/dsaa/tree/master/1791-find-center-of-star-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/RajsekharNandi/dsaa/tree/master/2076-process-restricted-friend-requests) |
