@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/RajsekharNandi/dsaa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0142-linked-list-cycle-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/RajsekharNandi/dsaa/tree/master/0387-first-unique-character-in-a-string) |
 | [0705-design-hashset](https://github.com/RajsekharNandi/dsaa/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/RajsekharNandi/dsaa/tree/master/0049-group-anagrams) |
 | [0115-distinct-subsequences](https://github.com/RajsekharNandi/dsaa/tree/master/0115-distinct-subsequences) |
 | [0301-remove-invalid-parentheses](https://github.com/RajsekharNandi/dsaa/tree/master/0301-remove-invalid-parentheses) |
+| [0387-first-unique-character-in-a-string](https://github.com/RajsekharNandi/dsaa/tree/master/0387-first-unique-character-in-a-string) |
 | [0678-valid-parenthesis-string](https://github.com/RajsekharNandi/dsaa/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
 | [0771-jewels-and-stones](https://github.com/RajsekharNandi/dsaa/tree/master/0771-jewels-and-stones) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/RajsekharNandi/dsaa/tree/master/0387-first-unique-character-in-a-string) |
 | [0767-reorganize-string](https://github.com/RajsekharNandi/dsaa/tree/master/0767-reorganize-string) |
 | [1189-maximum-number-of-balloons](https://github.com/RajsekharNandi/dsaa/tree/master/1189-maximum-number-of-balloons) |
 | [1267-count-servers-that-communicate](https://github.com/RajsekharNandi/dsaa/tree/master/1267-count-servers-that-communicate) |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/RajsekharNandi/dsaa/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/RajsekharNandi/dsaa/tree/master/0622-design-circular-queue) |
 | [0933-number-of-recent-calls](https://github.com/RajsekharNandi/dsaa/tree/master/0933-number-of-recent-calls) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/RajsekharNandi/dsaa/tree/master/1700-number-of-students-unable-to-eat-lunch) |
