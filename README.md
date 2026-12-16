@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0706-design-hashmap](https://github.com/RajsekharNandi/dsaa/tree/master/0706-design-hashmap) |
 | [0724-find-pivot-index](https://github.com/RajsekharNandi/dsaa/tree/master/0724-find-pivot-index) |
 | [0835-image-overlap](https://github.com/RajsekharNandi/dsaa/tree/master/0835-image-overlap) |
+| [0875-koko-eating-bananas](https://github.com/RajsekharNandi/dsaa/tree/master/0875-koko-eating-bananas) |
 | [0997-find-the-town-judge](https://github.com/RajsekharNandi/dsaa/tree/master/0997-find-the-town-judge) |
 | [1202-smallest-string-with-swaps](https://github.com/RajsekharNandi/dsaa/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/RajsekharNandi/dsaa/tree/master/1254-number-of-closed-islands) |
@@ -505,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajsekharNandi/dsaa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajsekharNandi/dsaa/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/RajsekharNandi/dsaa/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/RajsekharNandi/dsaa/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/RajsekharNandi/dsaa/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/RajsekharNandi/dsaa/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/RajsekharNandi/dsaa/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
