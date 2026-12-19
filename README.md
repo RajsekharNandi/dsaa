@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RajsekharNandi/dsaa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/RajsekharNandi/dsaa/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajsekharNandi/dsaa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajsekharNandi/dsaa/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajsekharNandi/dsaa/tree/master/0215-kth-largest-element-in-an-array) |
 | [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
@@ -352,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/RajsekharNandi/dsaa/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RajsekharNandi/dsaa/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3483-unique-3-digit-even-numbers](https://github.com/RajsekharNandi/dsaa/tree/master/3483-unique-3-digit-even-numbers) |
@@ -640,6 +643,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
 | [1201-ugly-number-iii](https://github.com/RajsekharNandi/dsaa/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/RajsekharNandi/dsaa/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
@@ -720,4 +724,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/1143-longest-common-subsequence) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/RajsekharNandi/dsaa/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
