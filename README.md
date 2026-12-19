@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajsekharNandi/dsaa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajsekharNandi/dsaa/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajsekharNandi/dsaa/tree/master/0215-kth-largest-element-in-an-array) |
+| [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/RajsekharNandi/dsaa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/RajsekharNandi/dsaa/tree/master/0115-distinct-subsequences) |
 | [0118-pascals-triangle](https://github.com/RajsekharNandi/dsaa/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/RajsekharNandi/dsaa/tree/master/0152-maximum-product-subarray) |
+| [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
 | [0486-predict-the-winner](https://github.com/RajsekharNandi/dsaa/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/RajsekharNandi/dsaa/tree/master/0678-valid-parenthesis-string) |
 | [0940-distinct-subsequences-ii](https://github.com/RajsekharNandi/dsaa/tree/master/0940-distinct-subsequences-ii) |
@@ -507,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/RajsekharNandi/dsaa/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajsekharNandi/dsaa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajsekharNandi/dsaa/tree/master/0209-minimum-size-subarray-sum) |
+| [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/RajsekharNandi/dsaa/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/RajsekharNandi/dsaa/tree/master/0875-koko-eating-bananas) |
 | [1201-ugly-number-iii](https://github.com/RajsekharNandi/dsaa/tree/master/1201-ugly-number-iii) |
@@ -704,4 +707,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/RajsekharNandi/dsaa/tree/master/0215-kth-largest-element-in-an-array) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
