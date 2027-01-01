@@ -531,6 +531,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/RajsekharNandi/dsaa/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RajsekharNandi/dsaa/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/RajsekharNandi/dsaa/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/RajsekharNandi/dsaa/tree/master/0278-first-bad-version) |
 | [0300-longest-increasing-subsequence](https://github.com/RajsekharNandi/dsaa/tree/master/0300-longest-increasing-subsequence) |
 | [0704-binary-search](https://github.com/RajsekharNandi/dsaa/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/RajsekharNandi/dsaa/tree/master/0875-koko-eating-bananas) |
@@ -754,4 +755,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/RajsekharNandi/dsaa/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RajsekharNandi/dsaa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
